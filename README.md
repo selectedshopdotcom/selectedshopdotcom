@@ -11,5 +11,5 @@ In 2026 I built the **AI Content Kit** apps: apps that build a kit about you and
 **548 commits · 62 days of code · 136+ hours recorded · 225 checks before every release**, and that is only a fraction of the time. Research, planning and testing came on top.
 
 📖 **[Read the build story](https://github.com/selectedshopdotcom/the-build-story)**: every month, every milestone, colour coded.  
-🚀 **[See the 22 apps](https://ai-content-kit.selectedshop.com/)**  
+🚀 **[See the 22 apps](https://selectedshop.com/)**  
 ⭐ **Follow me** to watch the next apps get built.
